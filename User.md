@@ -37,7 +37,7 @@ print(session.get_user('jeffalo').profile.bio)
 
 ### get_projects(all=False, limit=20, offset=0)
 
-Gets a list of the user's shared projects. If the "all" parameter is set to True, it will get all of the user's projects.
+Gets a list of the user's shared projects. If the "all" parameter is set to True, it will get all of the user's projects. Returns an array of [Project](/CubeyTheCube/scratchclient/wiki/Project) objects.
 
 **Example**
 ```python
@@ -47,7 +47,7 @@ print(session.get_user('griffpatch').get_projects()[0].title)
 
 ### get_curating(all=False, limit=20, offset=0)
 
-Gets a list of studios the user is curating.
+Gets a list of studios the user is curating. Returns an array of [Studio](/CubeyTheCube/scratchclient/wiki/Studio) objects.
 
 **Example**
 ```python
@@ -57,11 +57,11 @@ print(session.get_user('griffpatch').get_studios()[0].title)
 
 ### get_favorites(all=False, limit=20, offset=0)
 
-Gets a list of projects the user has favorited.
+Gets a list of projects the user has favorited. Returns an array of [Project](/CubeyTheCube/scratchclient/wiki/Project) objects.
 
 ### get_followers(all=False, limit=20, offset=0)
 
-Gets a list of users that are following the user.
+Gets a list of users that are following the user. Returns an array of User objects.
 
 **Example**
 ```python
@@ -71,7 +71,7 @@ print(session.get_user('griffpatch').get_followers()[0].username)
 
 ### get_following(all=False, limit=20, offset=0)
 
-Gets a list of users that the user is following.
+Gets a list of users that the user is following. Returns an array of User objects.
 
 **Example**
 ```python
