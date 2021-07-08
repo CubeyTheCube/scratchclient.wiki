@@ -84,9 +84,9 @@ print(session.get_news()[0].title)
 # Wiki Wednesday!
 ```
 
-### get_messages(all=False, limit=20, offset=0)
+### get_messages(all=False, limit=20, offset=0, filter="all")
 
-Gets the messages of the logged in user as an array of [Message](/CubeyTheCube/scratchclient/wiki/Message) objects. If the `all` parameter is specified as `True`, all the messages are fetched. Otherwise, they are fetched with a limit of `limit` messages and and offset of `offset`.
+Gets the messages of the logged in user as an array of [Message](/CubeyTheCube/scratchclient/wiki/Message) objects. If the `all` parameter is specified as `True`, all the messages are fetched. Otherwise, they are fetched with a limit of `limit` messages and and offset of `offset`. If a filter is provided, the messages are filtered with it.
 
 **Example:**
 
@@ -94,7 +94,7 @@ Gets the messages of the logged in user as an array of [Message](/CubeyTheCube/s
 print(session.get_messages(all=True)[0].actor)
 # griffpatch
 
-print(session.get_messages(limit=40, offset=10)[0].comment_fragment)
+print(session.get_messages(limit=40, offset=10, filter="comments")[0].comment_fragment)
 # thank you my friend
 ```
 
